@@ -2,6 +2,7 @@
   <Project Path="04-11-2026/04-11-2026.csproj" />
   <Project Path="06-11-2026/06-11-2026.csproj" Id="93928284-0613-4b92-9837-d93eae1fc1f2" />
   <Project Path="BankSystem/BankSystem.csproj" Id="65450d94-6130-4853-a91b-340048d51612" />
+  <Project Path="Collections/Collections.csproj" Id="ee4d0ebc-3b00-4240-a6b5-3b4ff884879f" />
   <Project Path="DatabaseManagement/DatabaseManagement.csproj" Id="b88197e7-3676-48f9-aa88-247786af4101" />
   <Project Path="EmployeeSystem/EmployeeSystem.csproj" />
   <Project Path="FotoSipsak/FotoSipsak.csproj" Id="47bdebe7-2f93-4570-a40f-f132f1ab428b" />
