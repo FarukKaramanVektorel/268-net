@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Entity.Classes
 {
-    internal class OgretmenUye: Uyeler
+    public class OgretmenUye: Uyeler
     {
         public OgretmenUye(string adSoyad, string email) : base(adSoyad, email)
         {

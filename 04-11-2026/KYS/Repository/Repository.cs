@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace KYS.Repository
 {
-    internal class Repository<T>  where T : IEntity
+    public class Repository<T>  where T : IEntity
     {
         private readonly Dictionary<int, T> _kayitlar = new();
         private readonly string _kayitAdi;

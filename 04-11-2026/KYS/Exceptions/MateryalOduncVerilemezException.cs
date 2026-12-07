@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Exceptions
 {
-    internal class MateryalOduncVerilemezException : Exception
+    public class MateryalOduncVerilemezException : Exception
     {
         public MateryalOduncVerilemezException()
         {

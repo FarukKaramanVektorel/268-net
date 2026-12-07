@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Entity.Classes
 {
-    internal class Kitap:OduncVerilebilirMeteryal
+    public class Kitap:OduncVerilebilirMeteryal
     {
         private string _isbnNo;
 
@@ -39,7 +39,7 @@ namespace KYS.Entity.Classes
         }
 
 
-        public Kitap(string isbnNo, int sayfaSayisi, string yazar,int uyeId, string baslik, int yayinYili) : base(uyeId, baslik, yayinYili)
+        public Kitap(string isbnNo, int sayfaSayisi, string yazar,int? uyeId, string baslik, int yayinYili) : base(uyeId, baslik, yayinYili)
         {
             _isbnNo = isbnNo;
             _sayfaSayisi = sayfaSayisi;

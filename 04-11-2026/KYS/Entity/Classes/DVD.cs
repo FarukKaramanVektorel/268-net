@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Entity.Classes
 {
-    internal class DVD : OduncVerilebilirMeteryal
+    public class DVD : OduncVerilebilirMeteryal
     {
 
         private int _sure;
@@ -21,7 +21,7 @@ namespace KYS.Entity.Classes
             }
         }
 
-        public DVD(int sure, int uyeId, string baslik, int yayinYili) : base(uyeId, baslik, yayinYili)
+        public DVD(int sure, int? uyeId, string baslik, int yayinYili) : base(uyeId, baslik, yayinYili)
         {
             _sure = sure;
         }

@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Exceptions
 {
-    internal class KayitBulunamadiException : KutuphaneException
+    public class KayitBulunamadiException : KutuphaneException
     {
         public int ArananId { get; }
         public KayitBulunamadiException(int arananId, string kayitAdi) : base($"Kayıt bulunamadı: {kayitAdi} (ID: {arananId})")

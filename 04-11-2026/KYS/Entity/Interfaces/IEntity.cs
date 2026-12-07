@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Entity.Interfaces
 {
-    internal interface IEntity
+    public interface IEntity
     {
         int Id { get;  }
     }

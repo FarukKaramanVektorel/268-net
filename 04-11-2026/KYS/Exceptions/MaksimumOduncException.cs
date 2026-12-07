@@ -5,7 +5,7 @@ using System.Text;
 
 namespace KYS.Exceptions
 {
-    internal class MaksimumOduncException : KutuphaneException
+    public class MaksimumOduncException : KutuphaneException
     {
         public MaksimumOduncException(Uyeler uye) : base($"{uye.AdSoyad} en fazla {uye.MaksimumOduncSayisi} materyal ödünç alabilir")
         {

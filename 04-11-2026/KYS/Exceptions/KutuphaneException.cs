@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Exceptions
 {
-    internal class KutuphaneException : Exception
+    public class KutuphaneException : Exception
     {
         public KutuphaneException(string message) : base(message)
         {

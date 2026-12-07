@@ -5,7 +5,7 @@ using System.Text;
 
 namespace KYS.Entity.Classes
 {
-    internal abstract class Materyal:IEntity
+    public abstract class Materyal:IEntity
     {
         public int Id { get; }
 		private static int _sonId;

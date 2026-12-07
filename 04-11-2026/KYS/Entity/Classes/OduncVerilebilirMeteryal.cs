@@ -4,14 +4,14 @@ using KYS.Exceptions;
 
 namespace KYS.Entity.Classes
 {
-    internal abstract class OduncVerilebilirMeteryal : Materyal, IOduncAlinabilir
+    public abstract class OduncVerilebilirMeteryal : Materyal, IOduncAlinabilir
     { 
         public  int? OduncAlanUyeId { get; private set; }
         public  DateTime? OduncAlinmaTarihi { get; private set; }
         public  DateTime? SonIadeTarihi=> OduncAlinmaTarihi?.AddDays(OduncSuresiGunu);
         public bool OduncteMi => OduncAlanUyeId.HasValue;
         public  int OduncSuresiGunu { get; }  
-        protected OduncVerilebilirMeteryal(int uyeId,string baslik, int yayinYili) : base(baslik, yayinYili)
+        protected OduncVerilebilirMeteryal(int? uyeId,string baslik, int yayinYili) : base(baslik, yayinYili)
         {
             if(OduncteMi)
             {

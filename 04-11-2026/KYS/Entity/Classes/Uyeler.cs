@@ -5,7 +5,7 @@ using System.Text;
 
 namespace KYS.Entity.Classes
 {
-    internal class Uyeler : IEntity
+    public class Uyeler : IEntity
     {
         private static int _sonId = 1000;
 
@@ -13,6 +13,8 @@ namespace KYS.Entity.Classes
         private string _adSoyad;
 
         private List<int> _oduncAlinanMateryaller = new List<int>();
+
+        public List<int> OduncAlinanMateryaller => new List<int>(_oduncAlinanMateryaller);
         public string AdSoyad
         {
             get { return _adSoyad; }
@@ -75,7 +77,7 @@ namespace KYS.Entity.Classes
 
         public override string ToString()
         {
-            return $"Uyeler: {AdSoyad}, Email: {Email}, Borç: {Borc}";
+            return $"Uyeler:{Id}, Ad Soyad: {AdSoyad}, Email: {Email}, Borç: {Borc}";
         }
 
     }

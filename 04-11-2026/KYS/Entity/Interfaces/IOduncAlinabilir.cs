@@ -4,7 +4,7 @@ using System.Text;
 
 namespace KYS.Entity.Interfaces
 {
-    internal interface IOduncAlinabilir
+    public interface IOduncAlinabilir
     {        
         int? OduncAlanUyeId { get;  }
         DateTime? OduncAlinmaTarihi { get; }
